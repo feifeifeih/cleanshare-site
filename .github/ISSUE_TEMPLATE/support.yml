@@ -9,6 +9,12 @@ body:
 
         GitHub issues are public. Do not attach unredacted screenshots, private documents, passwords, addresses, account numbers, or any other sensitive information.
   - type: input
+    id: contact-info
+    attributes:
+      label: Contact info
+      description: Optional. Add an email address or GitHub username if you want a follow-up. This may be public.
+      placeholder: "email@example.com or @username"
+  - type: input
     id: app-version
     attributes:
       label: App version
