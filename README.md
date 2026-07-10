@@ -5,4 +5,4 @@ Public support and privacy pages for CleanShare.
 - Support: https://feifeifeih.github.io/cleanshare-site/support/
 - Privacy Policy: https://feifeifeih.github.io/cleanshare-site/privacy/
 
-Support requests are handled by email at feifeifeih@gmail.com.
+In-app support requests are submitted to the CleanShare support endpoint. Email support remains available at feifeifeih@gmail.com as a fallback.
