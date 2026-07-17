@@ -1,8 +1,8 @@
-# CleanShare Support Site
+# ShareVeil Support Site
 
-Public support and privacy pages for CleanShare.
+Public support and privacy pages for ShareVeil (formerly CleanShare).
 
-- Support: https://feifeifeih.github.io/cleanshare-site/support/
-- Privacy Policy: https://feifeifeih.github.io/cleanshare-site/privacy/
+- Support: https://feifeifeih.github.io/shareveil-site/support/
+- Privacy Policy: https://feifeifeih.github.io/shareveil-site/privacy/
 
-In-app support requests are submitted to the CleanShare support endpoint. Email support remains available at feifeifeih@gmail.com as a fallback.
+In-app support requests are submitted to the ShareVeil support endpoint. Email support remains available at feifeifeih@gmail.com as a fallback.
